@@ -1,0 +1,6 @@
+.env
+data/care.db
+__pycache__/
+.venv/
+.DS_Store
+.pytest_cache/
